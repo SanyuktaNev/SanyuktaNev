@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=180&section=header&text=Sanyukta%20Nevasekar&fontColor=ffffff&fontSize=42&fontAlignY=35" width="100%" alt="Sanyukta Nevasekar" />
 
-### Software Developer & Cybersecurity Enthusiast
+### Cybersecurity Researcher & Software Developer
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://sanyuktanevasekarportfolio.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/sanyukta-nevasekar-269600335/)
