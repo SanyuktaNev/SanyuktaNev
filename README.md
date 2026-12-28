@@ -52,7 +52,7 @@
 ## 📊 Languages
 
 <div align="center">
-<<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SanyuktaNev&theme=tokyonight" alt="Repositories by language" /> alt="Most used languages" />
+<<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SanyuktaNev&theme=tokyonight" alt="Repositories by language"/>
 </div>
 
 ---
